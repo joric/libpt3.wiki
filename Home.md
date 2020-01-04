@@ -20,6 +20,7 @@ Shiru player is far from accurate but it's 30% faster (!)
 ## TODO
 
 * ~~Match AY register up to 100% matches for all the pt3 parsers~~
+* fix envelope generation in the shiru ay rendering code
 * move mixer code out of the ChipTacts_per_outcount loop
 * optimize for mono output (don't need mixer there at all)
 
