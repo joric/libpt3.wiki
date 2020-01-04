@@ -15,7 +15,7 @@ ayemu, ay render, frames: 5376, writing wav...
 0.277000 seconds
 ```
 
-Shiru player is far from accurate but it's 30% faster (!)
+Shiru player is far from accurate but it's 40% faster (!)
 
 ## TODO
 
