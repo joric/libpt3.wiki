@@ -15,12 +15,11 @@ ayemul, ay render, frames: 5376, writing wav...
 0.277000 seconds
 ```
 
-## Notes
+Shiru player is far from accurate but it's 30% faster (!)
 
 ## TODO
 
-* AY register data 100% matches, that's a plus.
-* Shiru player is far from accurate but it's 30% faster (!)
+* ~~Match AY register up to 100% matches for all the pt3 parsers~~
 * move mixer code out of the ChipTacts_per_outcount loop
 * optimize for mono output (don't need mixer there at all)
 
