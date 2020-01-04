@@ -17,6 +17,8 @@ ayemu, ay render, frames: 5376, writing wav...
 
 Shiru player is far from accurate but it's 40% faster (!)
 
+Looks like Shiru uses 16 volume leves instead of 32, that might speed up the mixing.
+
 ## TODO
 
 * ~~100% match AY register data for all the pt3 parsers~~
