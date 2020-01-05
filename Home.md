@@ -19,7 +19,7 @@ Shiru player is far from accurate but it's 40% faster (!)
 
 Looks like Shiru uses 16 volume leves instead of 32, that might speed up the mixing.
 
-Using separate variables for each channel instead of loops appear to affect rendering time as well. Code overhead is so small that unrolled loops make about 40% difference. Example:
+Using separate variables for each channel instead of loops appear to affect rendering time as well. Code overhead is so small that unrolled loops make a lot of difference. Example:
 
 Replacing this:
 ```cpp
