@@ -49,7 +49,7 @@ for (int i=0; i<3; ++i) {
 ```
 
 
-Makes Shiru about as slow as ayemu.
+Makes Shiru about as slow as ayemu (at least with gcc on x86).
 
 ## TODO
 
