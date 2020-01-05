@@ -22,31 +22,32 @@ Looks like Shiru uses 16 volume leves instead of 32, that might speed up the mix
 Using separate variables for each channel instead of loops appear to affect rendering time as well. Code overhead is so small that unrolled loops make about 40% difference. Example:
 
 Replacing this:
-```
-		if (ay->tone[0].count >= (ay->reg[0] | (ay->reg[1] << 8))) {
-			ay->tone[0].count = 0;
-			ay->tone[0].state ^= 1;
-		}
-		if (ay->tone[1].count >= (ay->reg[2] | (ay->reg[3] << 8))) {
-			ay->tone[1].count = 0;
-			ay->tone[1].state ^= 1;
-		}
-		if (ay->tone[2].count >= (ay->reg[4] | (ay->reg[5] << 8))) {
-			ay->tone[2].count = 0;
-			ay->tone[2].state ^= 1;
-		}
+```cpp
+if (ay->tone[0].count >= (ay->reg[0] | (ay->reg[1] << 8))) {
+	ay->tone[0].count = 0;
+	ay->tone[0].state ^= 1;
+}
+if (ay->tone[1].count >= (ay->reg[2] | (ay->reg[3] << 8))) {
+	ay->tone[1].count = 0;
+	ay->tone[1].state ^= 1;
+}
+if (ay->tone[2].count >= (ay->reg[4] | (ay->reg[5] << 8))) {
+	ay->tone[2].count = 0;
+	ay->tone[2].state ^= 1;
+}
 
 ```
 
 With this:
+```cpp
+for (int i=0; i<3; ++i) {
+	if (ay->tone[i].count >= (ay->reg[i*2+0] | (ay->reg[i*2+1] << 8))) {
+		ay->tone[i].count = 0;
+		ay->tone[i].state ^= 1;
+	}
+}
 ```
-		for (int i=0; i<3; ++i) {
-			if (ay->tone[i].count >= (ay->reg[i*2+0] | (ay->reg[i*2+1] << 8))) {
-				ay->tone[i].count = 0;
-				ay->tone[i].state ^= 1;
-			}
-		}
-```
+
 
 Makes Shiru about as slow as ayemu.
 
