@@ -19,7 +19,7 @@ Shiru player is far from accurate but it's 40% faster (!)
 
 Looks like Shiru uses 16 volume leves instead of 32, that might speed up the mixing.
 
-Figures that unrolled loops in Shuru player affect the mixing time. E.g. the same Shiru player with loops for channels is about as slow as ayemu. Separate mixing routines increase the time as well. so maybe do everything in a single loop.
+Using separate variables for each channel instead of loops appear to affect rendering time as well. Code overhead is so small that the same Shiru player but with loops is about as slow as ayemu.
 
 ## TODO
 
