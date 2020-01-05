@@ -49,7 +49,7 @@ for (int i=0; i<3; ++i) {
 ```
 
 
-Makes Shiru about 5% slower (at least with gcc on x86).
+Makes the code about 5% slower (at least with gcc on x86).
 
 ## TODO
 
