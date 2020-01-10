@@ -49,7 +49,7 @@ for (int i=0; i<3; ++i) {
 ```
 
 
-Makes the whole rendering loop about 5% slower (at least with gcc on x86).
+Makes the whole rendering loop about 5% slower (at least with gcc -O3 on x86).
 
 ## TODO
 
