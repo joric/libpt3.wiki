@@ -2,17 +2,20 @@ Welcome to the libpt3 wiki!
 
 ## Benchmarks
 
-Results so far (use `benchmark.cmd 2>results.txt`):
+Results so far (use `bash benchmark.sh 2>results.txt`):
 
 ```
 shiru, pt3 reader, is_ts: 0, frames: 5376, loop: 384
-0.011000 seconds
+0.015625 seconds
 zxssk, pt3 reader, is_ts: 0, frames: 5376, loop: 0
-0.011000 seconds
-shiru, ay render, frames: 5376, writing wav...
-0.173000 seconds
+0.015625 seconds
 ayemu, ay render, frames: 5376, writing wav...
-0.277000 seconds
+0.203125 seconds
+shiru, ay render, frames: 5376, writing wav...
+0.140625 seconds
+joric, ay render, frames: 5376, writing wav...
+0.125000 seconds
+
 ```
 
 Shiru player is far from accurate but it's 40% faster (!)
