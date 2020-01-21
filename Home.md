@@ -1,5 +1,7 @@
 Welcome to the libpt3 wiki!
 
+This is in a testing stage so far, there's no library, just a bunch of code and benchmarks.
+
 ## Benchmarks
 
 Results so far (use `bash benchmark.sh 2>results.txt`):
