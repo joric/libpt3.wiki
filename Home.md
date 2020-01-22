@@ -1,6 +1,6 @@
 Welcome to the libpt3 wiki!
 
-This is in a testing stage, no library, just a bunch of code and benchmarks.
+This is in a testing stage, no library, just a bunch of code and benchmarks, but you can actually use it.
 
 ## Benchmarks
 
