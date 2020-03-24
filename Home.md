@@ -62,6 +62,5 @@ Makes the whole rendering loop about 5% slower (at least with gcc -O3 on x86).
 
 ## References
 
-* https://github.com/joric/libpt3
 * https://github.com/joric/ts80player/wiki/PT3-player
 * https://github.com/joric/rage
