@@ -17,7 +17,7 @@ shiru, ay render, frames: 5376, writing wav...
 0.125000 seconds
 ```
 
-Shiru player is far from accurate but it's 40% faster (!)
+Shiru player is far from accurate but it's 40% faster (!) Envelopes are absolutely wrong though.
 
 Looks like Shiru uses 16 volume leves instead of 32, that might speed up the mixing.
 
