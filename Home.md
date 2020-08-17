@@ -17,9 +17,9 @@ shiru, ay render, frames: 5376, writing wav...
 0.125000 seconds
 ```
 
-Shiru player is far from accurate but it's 40% faster (!) Envelopes are absolutely wrong though.
+Shiru player is far from accurate but it's 40% faster (!)
 
-Looks like Shiru uses 16 volume leves instead of 32, that might speed up the mixing.
+Looks like Shiru uses 16 volume leves instead of 32, that might speed up the mixing. But envelopes are absolutely broken.
 
 Using separate variables for each channel instead of loops appear to affect rendering time as well. Code overhead is so small that unrolled loops make a lot of difference. Example:
 
